@@ -1,16 +1,11 @@
-# Dependencies
-node_modules/
+# Node.js dependencies
+node_modules
 npm-debug.log*
+yarn-error.log*
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage
-coverage/
-.nyc_output
+# Git & CI/CD
+.git
+.github
 
 # Environment variables
 .env
@@ -21,14 +16,22 @@ coverage/
 logs
 *.log
 
-# IDE & editors
-.vscode/
-.idea/
+# Test & coverage files
+tests/
+coverage
+.nyc_output
+jest.config.js
+
+# Linting & config files
+.eslintrc*
+README.md
+
+# IDE & editor files
+.vscode
+.idea
 *.swp
 *.swo
 
-# OS files
+# OS-specific files
 .DS_Store
 Thumbs.db
-
-
